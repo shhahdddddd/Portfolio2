@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shahd Ben Hmida &middot; Portfolio Personnel — ISET Sfax &middot; IIT</title>
+  <meta name="description" content="Portfolio personnel de Shahd Ben Hmida — parcours en informatique, projets, passions créatives, stages, compétences, quiz et témoignage IIT." />
+  <meta name="theme-color" content="#7869af" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shahd Ben Hmida &middot; Portfolio Personnel" />
+  <meta property="og:description" content="Découvrez le parcours, les projets, les passions créatives, les stages et les compétences de Shahd Ben Hmida." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/profiles/hero-developer-illustration.png" />
+
+  <link rel="icon" href="./assets/images/identity/portfolio-mark.webp" type="image/webp" />
+
+  <!-- Google Fonts: Inter, Instrument Serif, Playfair Display & DM Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js" defer></script>
+  <script src="assets/js/emailjs-config.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body class="academic-page">
+  <!-- Barre de progression de défilement supérieure -->
+  <div class="page-progress" id="page-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- Lien d'évitement accessible -->
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Barre de navigation flottante style luxe -->
+  <header class="navigation" id="main-navigation">
+    <a href="#top" class="identity" aria-label="Accueil Shahd Ben Hmida">
+      <span class="initials" aria-hidden="true">SB</span>
+      <span class="full-name">Shahd Ben Hmida</span>
+    </a>
+
+    <!-- Menu Pilule en Verre Dépoli -->
+    <nav class="nav-pill" aria-label="Navigation principale">
+      <a href="#top" class="nav-link">Accueil</a>
+      <a href="#parcours" class="nav-link">Parcours</a>
+      <a href="#competences" class="nav-link">Compétences</a>
+      <a href="#stages" class="nav-link">Stages</a>
+      <a href="#projets" class="nav-link">Projets</a>
+      <a href="#passions" class="nav-link">Passions</a>
+      <a href="quiz.html" class="nav-link">Quiz</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#iit" class="nav-link">IIT</a>
+    </nav>
+
+    <!-- Réseaux Sociaux & Liens -->
+    <div class="nav-social">
+      <a href="https://www.linkedin.com/in/shahd-ben-hmida-20b293307/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+          <rect x="2" y="9" width="4" height="12"></rect>
+          <circle cx="4" cy="4" r="2"></circle>
+        </svg>
+      </a>
+      <a href="https://github.com/shhahdddddd" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Bouton Menu Mobile Hamburger -->
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M8 12h12M4 17h16"></path>
+      </svg>
+    </button>
+  </header>
+
+  <!-- Tiroir Mobile Plein Écran Dépoli -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-header">
+      <span class="mono">PLAN DU SITE</span>
+      <button class="mobile-close" id="mobile-close" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <div class="mobile-menu-links">
+      <a href="#top" class="mobile-link"><span>01</span> Accueil <i>&rarr;</i></a>
+      <a href="#parcours" class="mobile-link"><span>02</span> Parcours <i>&rarr;</i></a>
+      <a href="#competences" class="mobile-link"><span>03</span> Compétences <i>&rarr;</i></a>
+      <a href="#stages" class="mobile-link"><span>04</span> Stages <i>&rarr;</i></a>
+      <a href="#projets" class="mobile-link"><span>05</span> Projets <i>&rarr;</i></a>
+      <a href="#passions" class="mobile-link"><span>06</span> Passions <i>&rarr;</i></a>
+      <a href="quiz.html" class="mobile-link"><span>07</span> Quiz interactif <i>&rarr;</i></a>
+      <a href="#contact" class="mobile-link"><span>08</span> Contact <i>&rarr;</i></a>
+      <a href="#iit" class="mobile-link"><span>09</span> Témoignage IIT <i>&rarr;</i></a>
+    </div>
+    <div class="mobile-menu-footer">
+      <div class="mobile-socials">
+        <a href="https://www.linkedin.com/in/shahd-ben-hmida-20b293307/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/shhahdddddd" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:shahdbenhmida85@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenu">
+    <!-- =======================================================================
+         1. PAGE D'ACCUEIL : HERO, BIO & RÉSEAUX SOCIAUX
+         ======================================================================= -->
+    <section id="top" class="hero" tabindex="-1" aria-labelledby="hero-title">
+      <div class="hero-ghost" aria-hidden="true">SHAHD</div>
+      <p class="hero-location mono">BASÉE À SFAX &middot; TUNISIE</p>
+      
+
+
+      <div class="hero-image">
+        <img src="./assets/images/profiles/hero-developer-illustration.png" alt="Illustration de Shahd, développeuse, avec un ordinateur portable et un carnet de code" width="864" height="1152" fetchpriority="high" />
+      </div>
+
+      <div class="hero-left">
+        <p class="mono hero-label">BIENVENUE DANS MON UNIVERS<br /><strong>DE LA STRATÉGIE AU CODE</strong></p>
+        <h1 id="hero-title">Développeuse<br />full-stack<br />créatrice<br /><em>d'univers<br />numériques.</em></h1>
+        <a class="button ink" href="#projets">Découvrir mes projets <span>&rarr;</span></a>
+      </div>
+
+      <div class="hero-right">
+        <span class="mini-star" aria-hidden="true">&#10035;</span>
+        <p>Construit ligne<br />par ligne.</p>
+        <div class="hero-community" aria-label="Points clés du portfolio">
+          <div>
+            <strong><span>+</span>10</strong>
+            <p class="mono">PROJETS</p>
+          </div>
+          <div>
+            <strong><span>+</span>5</strong>
+            <p class="mono">LANGAGES</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION BIOGRAPHIE SUCCINCTE ET CARTE D'IDENTITÉ ÉTUDIANTE -->
+    <section id="apropos" class="section about" tabindex="-1">
+      <div class="section-head rv">
+        <p class="mono tag">01 / À PROPOS</p>
+        <h2>Un esprit curieux,<br /><em>passionné par la création.</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Texte biographique -->
+        <div class="about-text rv">
+          <h3>Bonjour, je suis Shahd.</h3>
+          <p>Je suis étudiante en génie informatique et développeuse full-stack, passionnée par la conception d'applications concrètes. Je travaille avec des technologies telles que <strong>Angular, Laravel, Flutter, TypeScript et Python.</strong></p>
+          <p>Je m'intéresse également à <strong>l'Intelligence Artificielle, aux LLM et au RAG</strong>, afin de concevoir des solutions plus intelligentes et innovantes.</p>
+          <p>J'aime apprendre en pratiquant, résoudre des problèmes et transformer des idées en projets réels.</p>
+          <a class="button outline" href="https://github.com/shhahdddddd?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Découvrir mes projets <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Badge Suspendu Interactif Étudiant -->
+        <div class="rv creator-col">
+          <div class="creator-card-wrap">
+            <div class="badge-pendulum" id="badge-pendulum">
+              <div class="lanyard-v2" aria-hidden="true">
+                <span>SHAHD BEN HMIDA &middot; ISET SFAX &middot; TECHNOLOGIES DE L'INFORMATIQUE</span>
+              </div>
+              <button class="creator-card" id="creator-card-toggle" aria-pressed="false" aria-label="Carte d'identité étudiante de Shahd Ben Hmida. Cliquez pour retourner.">
+                <span class="metal-clip" aria-hidden="true"></span>
+                
+                <!-- Face Avant -->
+                <div class="card-face card-front" aria-hidden="false">
+                  <div class="creator-band mono">
+                    <span>CARTE ÉTUDIANTE &middot; SHAHD</span>
+                    <span>&#10035;</span>
+                  </div>
+                  <div class="creator-photo">
+                    <div class="photo-orbit" aria-hidden="true"></div>
+                    <img src="./assets/images/profiles/about-portrait.jpg" alt="Portrait de Shahd Ben Hmida" width="864" height="1152" loading="lazy" />
+                    <span class="sticker" aria-hidden="true">ISET<br />SFAX</span>
+                  </div>
+                  <h3>Shahd Ben Hmida</h3>
+                  <p class="creator-role">Licence Technologies de l'Informatique (DSI)</p>
+                  <div class="creator-details mono">
+                    <span>INSTITUTION</span><span>ISET SFAX</span>
+                    <span>FORMATION</span><span>LICENCE TI (DSI)</span>
+                    <span>BACCALAURÉAT</span><span>LYCÉE H. MAAZOUN</span>
+                    <span>STAGES</span><span>SOFRECOM &middot; ASM</span>
+                  </div>
+                  <div class="creator-card-bottom">
+                    <div class="barcode-v2" aria-hidden="true">
+                      <i style="width:3px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:3px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:3px"></i><i style="width:1px"></i><i style="width:1px"></i><i style="width:3px"></i><i style="width:1px"></i><i style="width:2px"></i><i style="width:3px"></i>
+                    </div>
+                    <span class="creator-signature">Shahd.</span>
+                  </div>
+                  <span class="flip-hint mono">CLIQUEZ POUR RETOURNER &#8635;</span>
+                </div>
+
+                <!-- Face Arrière -->
+                <div class="card-face card-back" aria-hidden="true">
+                  <p class="mono">OBJECTIF &amp; RÉSUMÉ</p>
+                  <span class="back-star" aria-hidden="true">&#10035;</span>
+                  <h3>Concevoir,<br />coder,<br />innover.</h3>
+                  <ul>
+                    <li>Licence TI (DSI) &middot; ISET Sfax (2022&ndash;2025)</li>
+                    <li>Baccalauréat &middot; Lycée Habib Maazoun Sfax</li>
+                    <li>Stage d'initiation &middot; Sofrecom Tunisie (Tunis)</li>
+                    <li>Stage de perfectionnement &middot; ASM (Sfax)</li>
+                    <li>Projet de Fin d'Études (PFE) &middot; ASM (Sfax)</li>
+                    <li>Perspective ingénieur &middot; IIT Sfax</li>
+                  </ul>
+                  <p class="back-signature">Shahd Ben Hmida</p>
+                  <span class="mono back-hint">CLIQUER POUR REVENIR &#8635;</span>
+                </div>
+              </button>
+            </div>
+            <p class="card-instruction mono">RIGUEUR &middot; INNOVATION &middot; CRÉATIVITÉ</p>
+          </div>
+        </div>
+
+        <!-- Faits Marquants -->
+        <div class="about-facts rv">
+          <p class="mono small-label">À propos</p>
+          <div class="fact">
+            <span>Basée à</span>
+            <strong>Sfax, Tunisie</strong>
+          </div>
+          <div class="fact">
+            <span>Langues</span>
+            <strong>Arabe, Anglais, Français</strong>
+          </div>
+          <div class="fact">
+            <span>Spécialité</span>
+            <strong>React et TypeScript</strong>
+          </div>
+          <div class="fact">
+            <span>Recherche</span>
+            <strong>Postes juniors, télétravail OK</strong>
+          </div>
+          <blockquote>« Un code propre qui fonctionne, et des interfaces agréables à utiliser. »</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         2. PARCOURS ACADÉMIQUE & DIPLÔMES OBTENUS
+         ======================================================================= -->
+    <section id="parcours" class="section" tabindex="-1">
+      <div class="section-head rv">
+        <p class="mono tag">02 / PARCOURS</p>
+        <h2>Diplômes obtenus &amp;<br /><em>parcours académique.</em></h2>
+        <p style="color:var(--mute); font-size:14px; margin-top:12px;">Un parcours académique rigoureux axé sur l'excellence scientifique et technique.</p>
+      </div>
+
+      <!-- Liste Chronologique -->
+      <div class="timeline-list rv">
+        <!-- Étape 1 : Baccalauréat -->
+        <article class="timeline-card has-diploma">
+          <div class="timeline-content">
+            <h3>Baccalauréat Scientifique</h3>
+            <p class="timeline-institution">Lycée Habib Maazoun &middot; Sfax, Tunisie</p>
+            <p class="mono timeline-year">2023</p>
+            <p>Diplôme national obtenu avec mention.</p>
+          </div>
+          <span class="timeline-badge">DIPLÔME OBTENU &middot; MENTION TRÈS BIEN</span>
+          <button class="diploma-trigger" type="button" data-diploma-src="assets/images/diplomas/baccalaureat.jpg" data-diploma-title="Baccalauréat scientifique — 2023" data-diploma-alt="Diplôme du baccalauréat scientifique de Shahd Ben Hmida" aria-haspopup="dialog">
+            <img src="assets/images/diplomas/baccalaureat.jpg" alt="" loading="lazy" />
+            <span>Voir le diplôme</span>
+          </button>
+        </article>
+
+        <!-- Étape 2 : Licence ISET Sfax -->
+        <article class="timeline-card has-diploma">
+          <div class="timeline-content">
+            <h3>Licence en Technologies de l'Informatique (DSI)</h3>
+            <p class="timeline-institution">Institut Supérieur des Études Technologiques de Sfax (ISET Sfax) &middot; Tunisie</p>
+            <p class="mono timeline-year">2022 &mdash; 2025</p>
+            <p>Diplôme en développement des systèmes d'information.</p>
+          </div>
+          <span class="timeline-badge">DIPLÔME OBTENU</span>
+          <button class="diploma-trigger" type="button" data-diploma-src="assets/images/diplomas/licence.jpg" data-diploma-title="Licence en Technologies de l'Informatique — ISET Sfax" data-diploma-alt="Diplôme national de licence en Technologies de l'Informatique de Shahd Ben Hmida" aria-haspopup="dialog">
+            <img src="assets/images/diplomas/licence.jpg" alt="" loading="lazy" />
+            <span>Voir le diplôme</span>
+          </button>
+        </article>
+
+        <!-- Étape 3 : Perspective Cycle d'ingénieur IIT -->
+        <article class="timeline-card">
+          <div class="timeline-content">
+            <h3>Cycle d'Ingénieur en Génie Informatique</h3>
+            <p class="timeline-institution">Institut International de Technologie (IIT) &middot; Sfax, Tunisie</p>
+            <p class="mono timeline-year">2025 &mdash; 2028</p>
+            <p>Études en cours en génie informatique.</p>
+          </div>
+          <span class="timeline-badge">En cours</span>
+        </article>
+      </div>
+
+      <dialog class="diploma-dialog" id="diploma-dialog" aria-labelledby="diploma-dialog-title">
+        <div class="diploma-dialog-panel">
+          <div class="diploma-dialog-header">
+            <h2 id="diploma-dialog-title">Diplôme</h2>
+            <button class="diploma-dialog-close" id="diploma-dialog-close" type="button" aria-label="Fermer">&times;</button>
+          </div>
+          <img class="diploma-dialog-image" id="diploma-dialog-image" alt="" />
+        </div>
+      </dialog>
+
+    </section>
+
+    <!-- =======================================================================
+         3. COMPÉTENCES INFORMATIQUES MAÎTRISÉES
+         ======================================================================= -->
+    <section id="competences" class="section skills" tabindex="-1">
+      <div class="section-head rv">
+        <p class="tag mono">03 / COMPÉTENCES TECHNIQUES</p>
+        <h2>Technologies, langages &amp;<br /><em>outils du quotidien.</em></h2>
+        <p style="color:var(--mute); font-size:14px; margin-top:12px;">Environnements de développement, frameworks, langages, SGBD et méthodes agiles sous forme de tableau interactif.</p>
+      </div>
+
+      <!-- Filtres Interactifs -->
+      <div class="skill-filter rv" aria-label="Filtrer les compétences">
+        <button class="filter-btn selected" data-filter="All" aria-pressed="true">Tous</button>
+        <button class="filter-btn" data-filter="Frontend" aria-pressed="false">Frontend</button>
+        <button class="filter-btn" data-filter="Backend" aria-pressed="false">Backend</button>
+        <button class="filter-btn" data-filter="Bases de données" aria-pressed="false">Bases de données</button>
+        <button class="filter-btn" data-filter="Langages" aria-pressed="false">Langages</button>
+      </div>
+
+      <div class="skill-layout">
+        <!-- Grille des Compétences Dynamiques -->
+        <div class="skill-grid rv" id="skill-grid">
+          <!-- Injecté par assets/js/script.js avec les éléments informatiques -->
+        </div>
+
+        <!-- Inspecteur de Compétence en Direct -->
+        <aside class="skill-inspector rv" id="skill-inspector" aria-live="polite">
+          <span class="mono" id="inspector-tag">FRONTEND &middot; SPA</span>
+          <div class="inspector-symbol">
+            <span id="inspector-symbol-text">Re</span>
+            <span class="inspector-spark" aria-hidden="true">&#10035;</span>
+          </div>
+          <h3 id="inspector-title">React.js</h3>
+          <p id="inspector-desc">Architecture par composants modulaires et réutilisables, hooks modernes (useState, useEffect, custom hooks), Virtual DOM et applications web réactives haute performance.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. STAGES RÉALISÉS & EXPÉRIENCES PROFESSIONNELLES
+         ======================================================================= -->
+    <section id="stages" class="section" tabindex="-1">
+      <div class="section-head rv">
+        <p class="mono tag">04 / EXPÉRIENCES</p>
+        <h2>Apprendre sur le terrain :<br /><em>rôle, durée &amp; objectifs.</em></h2>
+        <p style="color:var(--mute); font-size:14px; margin-top:12px;">Chaque expérience a été l'opportunité de concrétiser les acquis théoriques dans un environnement professionnel.</p>
+      </div>
+
+      <div class="stages-grid rv">
+        <!-- Stage 1 : Sofrecom Tunisie -->
+        <article class="stage-card">
+          <div class="stage-header">
+            <span class="mono stage-tag">STAGE D'INITIATION</span>
+            <span class="mono stage-duration">1 MOIS &middot; ÉTÉ 2023</span>
+          </div>
+          <h3>Sofrecom Tunisie</h3>
+          <p class="stage-company">Groupe Orange &middot; Tunis</p>
+          
+          <p class="stage-brief">Participation au développement d'une plateforme e-learning avec Angular pour le frontend et Django pour le backend.</p>
+
+          <div class="stage-meta-row mono">
+            <span><strong>LIEU :</strong> Tunis</span>
+            <span><strong>DURÉE :</strong> 1 mois</span>
+            <span><strong>OBJECTIF :</strong> Plateforme e-learning avec Angular &amp; Django</span>
+          </div>
+
+          <div class="stage-chips">
+            <span>E-learning</span>
+            <span>Angular</span>
+            <span>Django</span>
+          </div>
+        </article>
+
+        <!-- Stage 2 : ASM Perfectionnement -->
+        <article class="stage-card">
+          <div class="stage-header">
+            <span class="mono stage-tag">STAGE DE PERFECTIONNEMENT</span>
+            <span class="mono stage-duration">2 MOIS &middot; ÉTÉ 2024</span>
+          </div>
+          <h3>Application de gestion de stock et d'inventaire</h3>
+          <p class="stage-company">Application Software Management &middot; Sfax</p>
+          
+          <p class="stage-brief">Développement d'une application de gestion de stock et d'inventaire avec Flutter, structurée selon l'architecture GetX, et Laravel pour le backend.</p>
+
+          <div class="stage-meta-row mono">
+            <span><strong>LIEU :</strong> Sfax</span>
+            <span><strong>DURÉE :</strong> 2 mois</span>
+            <span><strong>OBJECTIF :</strong> Flutter, architecture GetX &amp; Laravel</span>
+          </div>
+
+          <div class="stage-chips">
+            <span>Flutter</span>
+            <span>GetX</span>
+            <span>Laravel</span>
+            <span>Gestion de stock</span>
+            <span>Inventaire</span>
+          </div>
+        </article>
+
+        <!-- Stage 3 : ASM PFE -->
+        <article class="stage-card">
+          <div class="stage-header">
+            <span class="mono stage-tag">PROJET DE FIN D'ÉTUDES</span>
+            <span class="mono stage-duration">4 MOIS &middot; 2025</span>
+          </div>
+          <h3>Plateforme intelligente de recrutement &middot; PFE Licence</h3>
+          <p class="stage-company">Application Software Management &middot; Sfax</p>
+          
+          <p class="stage-brief">Conception, développement et déploiement d'une plateforme intelligente de recrutement avec Angular, Flutter, Django, Laravel, Jenkins, Redis, Docker et PostgreSQL.</p>
+
+          <div class="stage-meta-row mono">
+            <span><strong>LIEU :</strong> Sfax</span>
+            <span><strong>DURÉE :</strong> 4 mois</span>
+            <span><strong>OBJECTIF :</strong> Plateforme intelligente déployée</span>
+          </div>
+
+          <div class="stage-chips">
+            <span>Angular</span>
+            <span>Flutter</span>
+            <span>Django</span>
+            <span>Laravel</span>
+            <span>Jenkins</span>
+            <span>Redis</span>
+            <span>Docker</span>
+            <span>PostgreSQL</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. PROJETS NUMÉRIQUES PRÉSENTÉS
+         ======================================================================= -->
+    <section id="projets" class="section" tabindex="-1">
+      <div class="section-head rv">
+        <p class="mono tag">05 / PROJETS</p>
+        <h2>Savoir-faire technique &amp;<br /><em>projets concrets.</em></h2>
+        <p style="color:var(--mute); font-size:14px; margin-top:12px;">Une sélection de projets illustrant mes compétences techniques et mon expérience.</p>
+      </div>
+
+      <div class="projects-deck rv" id="projects-carousel" role="region" aria-roledescription="carousel" aria-label="Vitrine de projets" tabindex="0">
+        <div class="projects-stage" id="projects-stage">
+          <!-- Card 1 -->
+          <article class="project-slide" data-index="0" data-theme="taupe">
+            <span class="mono project-slide-kicker">E-COMMERCE &middot; REACT.JS</span>
+            <div class="project-slide-art">
+              <span class="project-monogram" aria-hidden="true">E</span>
+              <button class="project-pill-btn" type="button" data-project-id="0">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Voir le projet</span>
+              </button>
+            </div>
+            <div class="project-slide-body">
+              <span class="mono project-slide-cat">FRONTEND &amp; E-COMMERCE</span>
+              <h3>Site E-Commerce</h3>
+              <p>Boutique en ligne développée avec React.js permettant de parcourir les produits, gérer le panier et offrir une interface responsive.</p>
+              <div class="project-slide-tech" aria-label="Technologies utilisées">
+                <span>React.js</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 (Default center) -->
+          <article class="project-slide" data-index="1" data-theme="periwinkle">
+            <span class="mono project-slide-kicker">MACHINE LEARNING &middot; PRÉDICTION</span>
+            <div class="project-slide-art">
+              <span class="project-monogram" aria-hidden="true">S</span>
+              <button class="project-pill-btn" type="button" data-project-id="1">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Voir le projet</span>
+              </button>
+            </div>
+            <div class="project-slide-body">
+              <span class="mono project-slide-cat">MACHINE LEARNING &amp; IA</span>
+              <h3>Vitesse de Vente ML</h3>
+              <p>Modèle de Machine Learning permettant de détecter la vitesse de vente d'un produit afin d'anticiper la demande et optimiser le stock.</p>
+              <div class="project-slide-tech" aria-label="Technologies utilisées">
+                <span>Machine Learning</span>
+                <span>Python</span>
+                <span>Données</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-slide" data-index="2" data-theme="terracotta">
+            <span class="mono project-slide-kicker">RÉSERVATION &middot; PHP</span>
+            <div class="project-slide-art">
+              <span class="project-monogram" aria-hidden="true">M</span>
+              <button class="project-pill-btn" type="button" data-project-id="2">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Voir le projet</span>
+              </button>
+            </div>
+            <div class="project-slide-body">
+              <span class="mono project-slide-cat">BACKEND &amp; APPLICATION WEB</span>
+              <h3>Réservation de Films</h3>
+              <p>Application web de réservation de billets de cinéma développée en PHP pour consulter les films, les séances et gérer les réservations.</p>
+              <div class="project-slide-tech" aria-label="Technologies utilisées">
+                <span>PHP</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="project-slide" data-index="3" data-theme="sage">
+            <span class="mono project-slide-kicker">PORTFOLIO PERSONNEL</span>
+            <div class="project-slide-art">
+              <span class="project-monogram" aria-hidden="true">P</span>
+              <button class="project-pill-btn" type="button" data-project-id="3">
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Voir le projet</span>
+              </button>
+            </div>
+            <div class="project-slide-body">
+              <span class="mono project-slide-cat">DÉVELOPPEMENT WEB</span>
+              <h3>Portfolio Personnel</h3>
+              <p>Site personnel responsive conforme au W3C avec design glassmorphique, inspecteur de compétences et quiz interactif en JavaScript.</p>
+              <div class="project-slide-tech" aria-label="Technologies utilisées">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-controls">
+          <button type="button" class="projects-nav-btn" id="projects-prev" aria-label="Projet précédent">&larr;</button>
+          <div class="projects-dots" id="projects-dots" role="group" aria-label="Choisir un projet">
+            <button type="button" aria-label="Afficher Site E-Commerce" aria-pressed="false"><span></span></button>
+            <button type="button" aria-label="Afficher Vitesse de Vente ML" aria-pressed="true"><span></span></button>
+            <button type="button" aria-label="Afficher Réservation de Films" aria-pressed="false"><span></span></button>
+            <button type="button" aria-label="Afficher Portfolio Personnel" aria-pressed="false"><span></span></button>
+          </div>
+          <button type="button" class="projects-nav-btn" id="projects-next" aria-label="Projet suivant">&rarr;</button>
+        </div>
+        <p class="mono projects-status" id="projects-status" aria-live="polite">02 / 04 &middot; Vitesse de Vente ML</p>
+      </div>
+
+      <!-- Project detail preview dialog -->
+      <dialog class="project-detail-dialog" id="project-detail-dialog" aria-labelledby="project-dialog-title">
+        <div class="project-dialog-panel">
+          <div class="project-dialog-art" id="project-dialog-art">
+            <span class="project-dialog-monogram" id="project-dialog-monogram" aria-hidden="true">S</span>
+            <button type="button" class="project-dialog-close" id="project-dialog-close" aria-label="Fermer les détails du projet">&times;</button>
+          </div>
+          <div class="project-dialog-body">
+            <span class="mono project-slide-cat" id="project-dialog-cat">MACHINE LEARNING &amp; IA</span>
+            <h3 id="project-dialog-title">Vitesse de Vente ML</h3>
+            <p id="project-dialog-desc"></p>
+            <p class="mono project-dialog-context" id="project-dialog-context"></p>
+            <div class="project-dialog-tags" id="project-dialog-tags"></div>
+            <div class="project-dialog-actions">
+              <a class="button ink" id="project-dialog-repo" href="https://github.com/shhahdddddd?tab=repositories" target="_blank" rel="noopener noreferrer">
+                Voir sur GitHub <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </dialog>
+
+    </section>
+
+    <!-- =======================================================================
+         6. PASSIONS & CRÉATIVITÉ
+         ======================================================================= -->
+    <section id="passions" class="section passions-preview" tabindex="-1" aria-labelledby="passions-title">
+      <div class="passions-layout">
+        <div class="passion-copy rv">
+          <p class="mono tag">06 / PASSIONS &amp; CRÉATIVITÉ</p>
+          <h2 id="passions-title">Un monde d'histoires.<br /><em>Une page à la fois.</em></h2>
+          <p>Les livres m'aident à ralentir, découvrir de nouvelles perspectives et laisser libre cours à mon imagination. J'aime avoir une pile d'histoires à portée de main et trouver un coin calme pour lire.</p>
+          <a class="button outline" href="passions.html">Découvrir mes passions <span>&rarr;</span></a>
+        </div>
+
+        <div class="book-gallery rv" aria-label="Livres et lecture">
+          <figure class="book-photo book-photo-stack">
+            <img src="./assets/images/profiles/book-stack.jpg" alt="Une pile de livres à lire" loading="lazy" />
+            <figcaption>MON PETIT COIN LECTURE</figcaption>
+          </figure>
+          <figure class="book-photo book-photo-reading">
+            <img src="./assets/images/profiles/reading-in-library.jpg" alt="Une lectrice plongée dans un livre dans une bibliothèque" loading="lazy" />
+            <figcaption>PLONGÉE DANS UNE BELLE HISTOIRE</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. PAGE DE CONTACT (FORMULAIRE HTML D'ENVOI D'EMAIL & INFOS)
+         ======================================================================= -->
+    <section id="contact" class="section contact" tabindex="-1">
+      <p class="tag mono rv">07 / CONTACT</p>
+      
+      <div class="contact-head rv">
+        <h2 aria-label="Une idée, un stage ? Écrivons-nous.">
+          <span class="hop-line">
+            <span class="hop">U</span><span class="hop">n</span><span class="hop">e</span> <span class="hop">i</span><span class="hop">d</span><span class="hop">é</span><span class="hop">e</span>, <span class="hop">u</span><span class="hop">n</span> <span class="hop">s</span><span class="hop">t</span><span class="hop">a</span><span class="hop">g</span><span class="hop">e</span> ?
+          </span><br />
+          <span class="italic-line hop-line">
+            <span class="hop">É</span><span class="hop">c</span><span class="hop">r</span><span class="hop">i</span><span class="hop">v</span><span class="hop">o</span><span class="hop">n</span><span class="hop">s</span><span class="hop">-</span><span class="hop">n</span><span class="hop">o</span><span class="hop">u</span><span class="hop">s</span>.
+          </span>
+        </h2>
+
+      </div>
+
+      <!-- Actions Rapides -->
+      <div class="meeting-actions rv">
+        <a class="button ink" href="mailto:shahdbenhmida85@gmail.com">
+          Envoyer un email <span>&rarr;</span>
+        </a>
+        <a class="button meeting-button" href="https://www.linkedin.com/in/shahd-ben-hmida-20b293307/" target="_blank" rel="noopener noreferrer">
+          Me contacter sur LinkedIn <span>&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Copier l'Email avec Toast -->
+      <div class="email-row rv">
+        <a href="mailto:shahdbenhmida85@gmail.com" class="direct-email">shahdbenhmida85@gmail.com</a>
+        <button class="copy-button" id="copy-email-btn" type="button" aria-label="Copier l'adresse email">
+          <span>Copier l'email</span>
+        </button>
+      </div>
+
+      <!-- Liens Réseaux Sociaux -->
+      <div class="contact-links rv">
+        <a href="https://www.linkedin.com/in/shahd-ben-hmida-20b293307/" target="_blank" rel="noreferrer">
+          LinkedIn <span>&rarr;</span>
+          <small>Réseau professionnel</small>
+        </a>
+        <a href="https://github.com/shhahdddddd" target="_blank" rel="noreferrer">
+          GitHub <span>&rarr;</span>
+          <small>Dépôts &amp; Projets open-source</small>
+        </a>
+        <a href="mailto:shahdbenhmida85@gmail.com">
+          Email Personnel <span>&rarr;</span>
+          <small>Réponse rapide sous 24h</small>
+        </a>
+      </div>
+
+      <!-- Formulaire HTML d'Envoi d'Email -->
+      <div class="contact-form-container rv">
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name" class="mono">VOTRE NOM &amp; PRÉNOM *</label>
+              <input type="text" id="contact-name" name="from_name" autocomplete="name" maxlength="100" placeholder="Comment vous appelez-vous ?" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" class="mono">VOTRE EMAIL</label>
+              <input type="email" id="contact-email" name="reply_to" autocomplete="email" maxlength="254" placeholder="nom@exemple.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+              <label for="contact-subject" class="mono">OBJET DU MESSAGE *</label>
+              <input type="text" id="contact-subject" name="subject" maxlength="150" placeholder="Proposition de stage, projet, échange..." required />
+          </div>
+          <div class="form-group">
+            <label for="contact-msg" class="mono">VOTRE MESSAGE</label>
+            <textarea id="contact-msg" name="message" rows="4" minlength="10" maxlength="5000" placeholder="Décrivez votre proposition ou votre message..." required></textarea>
+          </div>
+          <button type="submit" class="button ink submit-btn">
+            Envoyer le message <span>&rarr;</span>
+          </button>
+          <p class="form-status mono" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         08. PERSPECTIVE & TÉMOIGNAGE SUR L’IIT (INSTITUT INTERNATIONAL DE TECHNOLOGIE)
+         ======================================================================= -->
+    <section id="iit" class="section testimonial-section" tabindex="-1">
+      <div class="section-head rv">
+        <p class="mono tag">08 / TÉMOIGNAGE IIT</p>
+        <h2>L'Institut International de Technologie<br /><em>vision, pédagogie &amp; excellence.</em></h2>
+        <p style="color:var(--mute); font-size:14px; margin-top:12px;">Un retour d'expérience sur l'écosystème d'ingénierie de l'IIT et les perspectives offertes aux diplômés en technologies de l'information.</p>
+      </div>
+
+      <div class="iit-spotlight rv">
+        <figure class="iit-photo-card">
+          <img src="./assets/images/profiles/iit-testimonial.jpg" alt="Témoignage à l'Institut International de Technologie (IIT Sfax)" loading="lazy" />
+        </figure>
+
+        <article class="iit-story-card">
+          <span class="mono iit-card-tag">TÉMOIGNAGE &middot; IIT SFAX</span>
+          <h3>Une expérience concrète,<br /><em>tournée vers l'avenir.</em></h3>
+          <p>« Pour une diplômée en Licence Technologies de l'Informatique à l'ISET Sfax, l'IIT offre un cadre d'enseignement actif et pratique, inspiré des standards nord-américains, axé sur les projets réels et connecté aux entreprises technologiques. Une passerelle idéale pour poursuivre le cycle d'ingénieur en génie informatique. »</p>
+          <div class="iit-author-inline">
+            <div class="iit-avatar-mark">SB</div>
+            <div>
+              <strong>Shahd Ben Hmida</strong>
+              <small>Diplômée Licence TI (ISET Sfax) &middot; Cycle Ingénieur IIT Sfax</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       PIED DE PAGE (FOOTER)
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="footer-identity">
+      <span class="initials" style="width:34px;height:34px;font-size:11px;" aria-hidden="true">SB</span>
+      <span class="full-name">Shahd Ben Hmida &middot; Portfolio</span>
+    </div>
+    <div class="footer-credit mono">
+      <span>Fait avec soin &middot; Shahd Ben Hmida</span>
+    </div>
+    <div class="footer-actions mono">
+      <a href="./assets/documents/cv-shahd-ben-hmida.pdf" download="CV-Shahd-Ben-Hmida.pdf">Télécharger le CV &darr;</a>
+      <a href="#top" class="back-top" id="back-top-btn">Haut de page &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- NOTIFICATION TOAST -->
+  <div class="toast" id="toast-notify" role="alert" aria-live="assertive"></div>
+</body>
+</html>
+
+
+
+
