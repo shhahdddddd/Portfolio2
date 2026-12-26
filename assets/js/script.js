@@ -109,230 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --------------------------------------------------------------------------
-  // 4. SELECTED WORK 3D GLASS CAROUSEL
-  // --------------------------------------------------------------------------
-  const reelsData = [
-    {
-      id: 'youmi',
-      title: 'Youmi Beauty',
-      category: 'Beauté',
-      poster: './assets/images/work-samples/youmi.webp',
-      logo: './assets/images/brand-logos/youmi-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DdVq4v5Nu0x/',
-      desc: 'Contenu beauté authentique mettant en valeur la texture, la formulation et un éclat naturel au quotidien.'
-    },
-    {
-      id: 'bath-body',
-      title: 'Bath & Body Works',
-      category: 'Beauté',
-      poster: './assets/images/work-samples/bath-body.webp',
-      logo: './assets/images/brand-logos/bath-body-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DXFH15ijVVV/',
-      desc: 'Storytelling sensoriel et esthétique lifestyle conçus pour stimuler le trafic en boutique et les ventes en ligne.'
-    },
-    {
-      id: 'huda',
-      title: 'Huda Beauty',
-      category: 'Beauté',
-      poster: './assets/images/work-samples/huda.webp',
-      logo: './assets/images/brand-logos/huda-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DTf9msNEwOt/',
-      desc: 'Présentation dynamique et test de tenue transformant l’intérêt cosmétique en intention d’achat.'
-    },
-    {
-      id: 'dyson',
-      title: 'Dyson',
-      category: 'Beauté',
-      poster: './assets/images/work-samples/dyson.webp',
-      logo: './assets/images/brand-logos/dyson-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DTs4h_fDXNS/',
-      desc: 'Démonstration de coiffage haut de gamme mettant en avant la santé du cheveu, le flux d’air et la simplicité d’utilisation.'
-    },
-    {
-      id: 'nike',
-      title: 'Nike',
-      category: 'Vidéo commerciale',
-      poster: './assets/images/work-samples/nike-reel.webp',
-      logo: './assets/images/brand-logos/nike-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DXXDVuTDGtE/',
-      desc: 'Récit sportif inspirant axé sur la discipline, l’élan et la performance.'
-    },
-    {
-      id: 'almarai',
-      title: 'Almarai',
-      category: 'Vidéo commerciale',
-      poster: './assets/images/work-samples/almarai-reel.webp',
-      logo: './assets/images/brand-logos/almarai-trimmed.webp',
-      url: 'https://www.instagram.com/reel/DXcV0TTjbs0/',
-      desc: 'Création lifestyle du quotidien mettant en avant la fraîcheur, la convivialité familiale et la qualité.'
-    },
-    {
-      id: 'attraction',
-      title: 'Attraction',
-      category: 'Projet & Design',
-      poster: './assets/images/work-samples/attraction-reel.webp',
-      logo: './assets/images/identity/portfolio-mark.webp',
-      url: 'https://www.linkedin.com/in/shahd-ben-hmida-20b293307/',
-      desc: 'Design d\'interfaces engageantes, ergonomie visuelle et optimisation des interactions utilisateur.'
-    },
-    {
-      id: 'consistency',
-      title: 'Consistency',
-      category: 'Développement Web',
-      poster: './assets/images/work-samples/consistency-reel.webp',
-      logo: './assets/images/identity/portfolio-mark.webp',
-      url: 'https://www.linkedin.com/in/shahd-ben-hmida-20b293307/',
-      desc: 'Rigueur de développement, conventions de code propres et architecture modulaire pérenne.'
-    }
-  ];
-
-  const carouselReels = document.querySelectorAll('.glass-reel');
-  const prevBtn = document.getElementById('carousel-prev');
-  const nextBtn = document.getElementById('carousel-next');
-  const dotsContainer = document.getElementById('carousel-dots');
-  const dotButtons = dotsContainer ? dotsContainer.querySelectorAll('button') : [];
-  const statusLabel = document.getElementById('carousel-status');
-  const carouselEl = document.getElementById('glass-carousel');
-
-  let currentCarouselIndex = 0;
-  const totalReels = carouselReels.length;
-
-  function updateCarousel(index) {
-    currentCarouselIndex = (index + totalReels) % totalReels;
-
-    carouselReels.forEach((reel, i) => {
-      let offset = i - currentCarouselIndex;
-
-      // Circular wrap offsets so stage always looks balanced
-      if (offset > totalReels / 2) {
-        offset -= totalReels;
-      } else if (offset < -totalReels / 2) {
-        offset += totalReels;
-      }
-
-      reel.style.setProperty('--offset', offset);
-      reel.setAttribute('data-offset', offset);
-
-      if (offset === 0) {
-        reel.classList.add('current');
-        reel.classList.remove('offstage');
-        reel.setAttribute('aria-hidden', 'false');
-      } else {
-        reel.classList.remove('current');
-        if (Math.abs(offset) > 2) {
-          reel.classList.add('offstage');
-          reel.setAttribute('aria-hidden', 'true');
-        } else {
-          reel.classList.remove('offstage');
-          reel.setAttribute('aria-hidden', 'false');
-        }
-      }
-    });
-
-    // Update Dots
-    dotButtons.forEach((dot, i) => {
-      dot.setAttribute('aria-pressed', i === currentCarouselIndex ? 'true' : 'false');
-    });
-
-    // Update Status
-    if (statusLabel && reelsData[currentCarouselIndex]) {
-      statusLabel.textContent = reelsData[currentCarouselIndex].title;
-    }
-  }
-
-  prevBtn?.addEventListener('click', () => updateCarousel(currentCarouselIndex - 1));
-  nextBtn?.addEventListener('click', () => updateCarousel(currentCarouselIndex + 1));
-
-  dotButtons.forEach((dot, idx) => {
-    dot.addEventListener('click', () => updateCarousel(idx));
-  });
-
-  // Touch Swipe for Mobile
-  let touchStartX = 0;
-  let touchEndX = 0;
-
-  carouselEl?.addEventListener('touchstart', (e) => {
-    touchStartX = e.changedTouches[0].screenX;
-  }, { passive: true });
-
-  carouselEl?.addEventListener('touchend', (e) => {
-    touchEndX = e.changedTouches[0].screenX;
-    const diff = touchStartX - touchEndX;
-    if (Math.abs(diff) > 40) {
-      if (diff > 0) {
-        updateCarousel(currentCarouselIndex + 1);
-      } else {
-        updateCarousel(currentCarouselIndex - 1);
-      }
-    }
-  }, { passive: true });
-
-  // Keyboard Navigation when Carousel is focused
-  carouselEl?.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') {
-      updateCarousel(currentCarouselIndex - 1);
-    } else if (e.key === 'ArrowRight') {
-      updateCarousel(currentCarouselIndex + 1);
-    }
-  });
-
-  // Initial Carousel Render
-  updateCarousel(0);
-
-  // --------------------------------------------------------------------------
-  // 5. REEL PREVIEW MODAL DIALOG
-  // --------------------------------------------------------------------------
-  const reelDialog = document.getElementById('reel-dialog');
-  const dialogCloseBtn = document.getElementById('dialog-close-btn');
-  const dialogTitle = document.getElementById('dialog-title');
-  const dialogCategory = document.getElementById('dialog-category');
-  const dialogPoster = document.getElementById('dialog-poster');
-  const dialogDesc = document.getElementById('dialog-desc');
-  const dialogWatchBtn = document.getElementById('dialog-watch-btn');
-  const dialogLink = document.getElementById('dialog-link');
-
-  function openReelModal(reelIdx) {
-    const data = reelsData[reelIdx];
-    if (!data || !reelDialog) return;
-
-    if (dialogTitle) dialogTitle.textContent = data.title;
-    if (dialogCategory) dialogCategory.textContent = data.category;
-    if (dialogPoster) {
-      dialogPoster.src = data.poster;
-      dialogPoster.alt = `Aperçu de ${data.title}`;
-    }
-    if (dialogDesc) dialogDesc.textContent = data.desc;
-    if (dialogWatchBtn) dialogWatchBtn.href = data.url;
-    if (dialogLink) dialogLink.href = data.url;
-
-    reelDialog.showModal();
-  }
-
-  // Hook all Play Buttons
-  document.querySelectorAll('.reel-play').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const reelId = parseInt(btn.getAttribute('data-reel-id'), 10);
-      openReelModal(reelId);
-    });
-  });
-
-  dialogCloseBtn?.addEventListener('click', () => reelDialog?.close());
-
-  // Close when clicking outside dialog (on backdrop)
-  reelDialog?.addEventListener('click', (e) => {
-    const rect = reelDialog.getBoundingClientRect();
-    const isInDialog = (
-      rect.top <= e.clientY && e.clientY <= rect.top + rect.height &&
-      rect.left <= e.clientX && e.clientX <= rect.left + rect.width
-    );
-    if (!isInDialog) {
-      reelDialog.close();
-    }
-  });
-
-  // --------------------------------------------------------------------------
-  // 6. TABLEAU PÉRIODIQUE DES COMPÉTENCES INFORMATIQUES & INSPECTEUR EN DIRECT
+  // 4. TABLEAU PÉRIODIQUE DES COMPÉTENCES INFORMATIQUES & INSPECTEUR EN DIRECT
   // --------------------------------------------------------------------------
   const skillsData = [
     // --- FRONTEND (Uniquement Tailwind CSS, React.js, Next.js & Angular) ---
@@ -547,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderSkills();
 
   // --------------------------------------------------------------------------
-  // 7. COPY EMAIL TO CLIPBOARD WITH ANIMATED TOAST
+  // 5. COPY EMAIL TO CLIPBOARD WITH ANIMATED TOAST
   // --------------------------------------------------------------------------
   const copyBtn = document.getElementById('copy-email-btn');
   const toast = document.getElementById('toast-notify');
@@ -572,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
-  // 8. EmailJS contact form
+  // 6. EmailJS contact form
   // --------------------------------------------------------------------------
   const contactForm = document.getElementById('contact-form');
   const formStatus = document.getElementById('form-status');
@@ -652,7 +429,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
-  // 9. BACK TO TOP BUTTON
+  // 7. BACK TO TOP BUTTON
   // --------------------------------------------------------------------------
   const backTopBtn = document.getElementById('back-top-btn');
   backTopBtn?.addEventListener('click', (e) => {
@@ -682,7 +459,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
-  // 10. Quiz de culture générale
+  // 8. Quiz de culture générale
   // --------------------------------------------------------------------------
   const quizQuestions = [
     {
@@ -969,7 +746,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // --------------------------------------------------------------------------
-  // 11. PROJECTS COVERFLOW DECK & DETAIL MODAL
+  // 9. PROJECTS COVERFLOW DECK & DETAIL MODAL
   // --------------------------------------------------------------------------
   const projectsData = [
     {
@@ -1155,7 +932,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --------------------------------------------------------------------------
-  // 12. SCROLL REVEAL OBSERVER
+  // 10. SCROLL REVEAL OBSERVER
   // --------------------------------------------------------------------------
   const rvElements = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
