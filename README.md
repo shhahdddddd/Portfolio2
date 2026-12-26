@@ -5,35 +5,49 @@ Site statique en HTML, CSS et JavaScript, sans étape de compilation ni dépenda
 ## Pages
 
 - `index.html` : accueil, sélection de projets et aperçu des passions.
-- `parcours.html` : formation et diplômes.
-- `competences.html` : compétences techniques.
-- `stages.html` : stages et expériences.
-- `projets.html` : la sélection interactive de projets de l'accueil, avec les mêmes fiches détaillées.
-- `passions.html` : intérêts et créativité.
-- `quiz.html` : quiz interactif de dix questions.
-- `contact.html` : coordonnées et formulaire.
-- `temoignage.html` : témoignage sur l'IIT.
+- `pages/parcours.html` : formation et diplômes.
+- `pages/competences.html` : compétences techniques.
+- `pages/stages.html` : stages et expériences.
+- `pages/projets.html` : la sélection interactive de projets de l'accueil, avec les mêmes fiches détaillées.
+- `pages/passions.html` : intérêts et créativité.
+- `pages/quiz.html` : quiz interactif de dix questions.
+- `pages/contact.html` : coordonnées et formulaire.
+- `pages/temoignage.html` : témoignage sur l'IIT.
 
 ## Structure
 
 ```text
-.
-├── *.html
+projet-html/
+├── .vscode/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── script.js
+│   │   └── emailjs-config.js
+│   ├── images/
+│   │   ├── brand-logos/
+│   │   ├── diplomas/
+│   │   ├── identity/
+│   │   ├── profiles/
+│   │   ├── social-accounts/
+│   │   └── work-samples/
+│   └── documents/
+├── pages/
+│   ├── competences.html
+│   ├── contact.html
+│   ├── parcours.html
+│   ├── passions.html
+│   ├── projets.html
+│   ├── quiz.html
+│   ├── stages.html
+│   └── temoignage.html
+├── index.html
 ├── README.md
-└── assets/
-    ├── css/style.css
-    ├── js/script.js
-    ├── documents/portfolio.pdf
-    └── images/
-        ├── identity/
-        ├── profiles/
-        ├── diplomas/
-        ├── social-accounts/
-        ├── brand-logos/
-        └── work-samples/
+└── favicon.ico
 ```
 
-Les pages restent à la racine pour conserver des adresses simples. Les fichiers partagés et les médias sont classés sous `assets/` par rôle. Ouvrir `index.html` directement ou servir le dossier avec un serveur statique. Les polices Google nécessitent Internet; des polices système servent de repli.
+Les pages secondaires sont rangées dans `pages/`; leurs liens vers les fichiers partagés remontent vers `../assets/`, et leur navigation revient vers `../index.html`. Ouvrir `index.html` directement ou servir le dossier avec un serveur statique. Les polices Google nécessitent Internet; des polices système servent de repli.
 
 ## Comportements et limites
 

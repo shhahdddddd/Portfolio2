@@ -3,36 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mon Témoignage sur l’IIT — Shahd Ben Hmida</title>
-  <meta name="description" content="Témoignage de Shahd Ben Hmida sur l'Institut International de Technologie (IIT Sfax) : environnement d'apprentissage, corps enseignant et excellence." />
-  <link rel="icon" href="./assets/images/identity/portfolio-mark.webp" type="image/webp" />
+  <title>Quiz de culture générale &middot; 10 questions — Shahd Ben Hmida</title>
+  <meta name="description" content="Testez votre culture générale avec dix questions interactives. Découvrez votre score et les bonnes réponses à la fin." />
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <script src="assets/js/script.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/script.js" defer></script>
 </head>
-<body>
+<body class="quiz-page">
   <div class="page-progress" id="page-progress"></div>
   <a class="skip-link" href="#main-content">Aller au contenu</a>
 
   <header class="navigation" id="main-navigation">
-    <a href="index.html" class="identity" aria-label="Accueil Shahd Ben Hmida">
+    <a href="../index.html" class="identity" aria-label="Accueil Shahd Ben Hmida">
       <span class="initials">SB</span>
       <span class="full-name">Shahd Ben Hmida</span>
     </a>
     <nav class="nav-pill" aria-label="Navigation">
-      <a href="index.html">Accueil</a>
+      <a href="../index.html">Accueil</a>
       <a href="parcours.html">Parcours</a>
       <a href="competences.html">Compétences</a>
       <a href="stages.html">Stages</a>
       <a href="projets.html">Projets</a>
       <a href="passions.html">Passions</a>
-      <a href="quiz.html">Quiz</a>
+      <a href="quiz.html" class="active">Quiz</a>
       <a href="contact.html">Contact</a>
-      <a href="temoignage.html" class="active">IIT</a>
+      <a href="temoignage.html">IIT</a>
     </nav>
     <div class="nav-social">
       <a href="https://www.linkedin.com/in/shahd-ben-hmida-20b293307/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
@@ -46,35 +46,28 @@
 
   <main id="main-content">
     <div class="page-hero">
-      <div class="breadcrumbs">
-        <a href="index.html">Accueil</a>
-        <span>&rarr;</span>
-        <span>Témoignage sur l'IIT</span>
-      </div>
-      <p class="tag mono">08 / PERSPECTIVE &amp; TÉMOIGNAGE IIT</p>
-      <h1>Mon témoignage sur l'IIT :<br /><em>vision, pédagogie &amp; excellence.</em></h1>
-      <p class="lede">L'Institut International de Technologie de Sfax offre un cadre académique d'excellence propice à l'épanouissement des futurs ingénieurs de demain.</p>
+      <h1>Mini quiz</h1>
     </div>
 
-    <section class="section testimonial-section" style="padding-top:20px;">
-      <div class="iit-spotlight">
-        <figure class="iit-photo-card">
-          <img src="./assets/images/profiles/iit-testimonial.jpg" alt="Témoignage à l'Institut International de Technologie (IIT Sfax)" loading="lazy" />
-        </figure>
+    <section class="section quiz-section">
+      <form id="quiz-form" novalidate>
+        <div class="quiz-grid" id="quiz-grid">
+          <!-- Généré dynamiquement par assets/js/script.js -->
+        </div>
 
-        <article class="iit-story-card">
-          <span class="mono iit-card-tag">TÉMOIGNAGE &middot; IIT SFAX</span>
-          <h3>Une expérience concrète,<br /><em>tournée vers l'avenir.</em></h3>
-          <p>« Pour une diplômée en Licence Technologies de l'Informatique à l'ISET Sfax, l'IIT offre un cadre d'enseignement actif et pratique, inspiré des standards nord-américains, axé sur les projets réels et connecté aux entreprises technologiques. Une passerelle idéale pour poursuivre le cycle d'ingénieur en génie informatique. »</p>
-          <div class="iit-author-inline">
-            <div class="iit-avatar-mark">SB</div>
-            <div>
-              <strong>Shahd Ben Hmida</strong>
-              <small>Diplômée Licence TI (ISET Sfax) &middot; Cycle Ingénieur IIT Sfax</small>
-            </div>
-          </div>
-        </article>
-      </div>
+        <div class="quiz-actions">
+          <button type="submit" class="button ink" id="quiz-submit-btn">
+            Voir mon résultat <span>&rarr;</span>
+          </button>
+          <button type="button" class="button outline" id="quiz-reset-btn">
+            Recommencer &#8635;
+          </button>
+        </div>
+        <p class="quiz-validation-status" id="quiz-validation-status" role="alert" aria-live="assertive" hidden></p>
+      </form>
+
+      <!-- Résultat & Corrections -->
+      <div id="quiz-result" class="quiz-result-box" aria-live="polite" hidden></div>
     </section>
   </main>
 
@@ -87,7 +80,7 @@
       <span>Shahd Ben Hmida</span>
     </div>
     <div class="footer-actions mono">
-      <a href="index.html">&larr; Retour à l'accueil</a>
+      <a href="../index.html">&larr; Retour à l'accueil</a>
     </div>
   </footer>
 </body>

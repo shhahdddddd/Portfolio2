@@ -3,33 +3,33 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Compétences Informatiques — Shahd Ben Hmida</title>
-  <meta name="description" content="Compétences informatiques de Shahd Ben Hmida : langages de programmation, frameworks, SGBD, environnements et méthodes agiles." />
-  <link rel="icon" href="./assets/images/identity/portfolio-mark.webp" type="image/webp" />
+  <title>Passions &amp; Créativité — Shahd Ben Hmida</title>
+  <meta name="description" content="Découvrez les passions créatives et l'univers personnel de Shahd Ben Hmida." />
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <script src="assets/js/script.js" defer></script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/script.js" defer></script>
 </head>
 <body>
   <div class="page-progress" id="page-progress"></div>
   <a class="skip-link" href="#main-content">Aller au contenu</a>
 
   <header class="navigation" id="main-navigation">
-    <a href="index.html" class="identity" aria-label="Accueil Shahd Ben Hmida">
+    <a href="../index.html" class="identity" aria-label="Accueil Shahd Ben Hmida">
       <span class="initials">SB</span>
       <span class="full-name">Shahd Ben Hmida</span>
     </a>
     <nav class="nav-pill" aria-label="Navigation">
-      <a href="index.html">Accueil</a>
+      <a href="../index.html">Accueil</a>
       <a href="parcours.html">Parcours</a>
-      <a href="competences.html" class="active">Compétences</a>
+      <a href="competences.html">Compétences</a>
       <a href="stages.html">Stages</a>
       <a href="projets.html">Projets</a>
-      <a href="passions.html">Passions</a>
+      <a href="passions.html" class="active">Passions</a>
       <a href="quiz.html">Quiz</a>
       <a href="contact.html">Contact</a>
       <a href="temoignage.html">IIT</a>
@@ -45,40 +45,25 @@
   </header>
 
   <main id="main-content">
-    <div class="page-hero">
-      <div class="breadcrumbs">
-        <a href="index.html">Accueil</a>
-        <span>&rarr;</span>
-        <span>Compétences informatiques</span>
-      </div>
-      <p class="tag mono">03 / STACK TECHNIQUE &amp; SAVOIR-FAIRE</p>
-      <h1>Compétences informatiques<br /><em>&amp; boîte à outils de développement.</em></h1>
-    </div>
-
-    <section class="section skills" style="padding-top:20px;">
-      <!-- Filtres -->
-      <div class="skill-filter rv" aria-label="Filtrer les compétences">
-        <button class="filter-btn selected" data-filter="All" aria-pressed="true">Tous</button>
-        <button class="filter-btn" data-filter="Frontend" aria-pressed="false">Frontend</button>
-        <button class="filter-btn" data-filter="Backend" aria-pressed="false">Backend</button>
-        <button class="filter-btn" data-filter="Bases de données" aria-pressed="false">Bases de données</button>
-        <button class="filter-btn" data-filter="Langages" aria-pressed="false">Langages</button>
-      </div>
-
-      <div class="skill-layout">
-        <div class="skill-grid rv" id="skill-grid">
-          <!-- Injecté dynamiquement par assets/js/script.js -->
+    <section id="passions" class="section passion passion-editorial" tabindex="-1">
+      <div class="passions-layout">
+        <div class="book-gallery rv" aria-label="Livres et lecture">
+          <figure class="book-photo book-photo-stack">
+            <img src="../assets/images/profiles/book-stack.jpg" alt="Une pile de livres à lire" fetchpriority="high" />
+            <figcaption>MON PETIT COIN LECTURE</figcaption>
+          </figure>
+          <figure class="book-photo book-photo-reading">
+            <img src="../assets/images/profiles/reading-in-library.jpg" alt="Illustration d'une lectrice plongée dans un livre dans une bibliothèque" />
+            <figcaption>PLONGÉE DANS UNE BELLE HISTOIRE</figcaption>
+          </figure>
         </div>
 
-        <aside class="skill-inspector rv" id="skill-inspector" aria-live="polite">
-          <span class="mono" id="inspector-tag">FRONTEND &middot; SPA</span>
-          <div class="inspector-symbol">
-            <span id="inspector-symbol-text">Re</span>
-            <span class="inspector-spark" aria-hidden="true">&#10035;</span>
-          </div>
-          <h3 id="inspector-title">React.js</h3>
-          <p id="inspector-desc">Architecture par composants modulaires et réutilisables, hooks modernes (useState, useEffect, custom hooks), Virtual DOM et applications web réactives haute performance.</p>
-        </aside>
+        <div class="passion-copy rv">
+          <p class="mono tag">LECTURE &amp; IMAGINATION</p>
+          <h1>Un monde d'histoires.<br /><em>Une page à la fois.</em></h1>
+          <p>« Les livres m'aident à ralentir, découvrir de nouvelles perspectives et laisser libre cours à mon imagination. J'aime avoir une pile d'histoires à portée de main et trouver un coin calme pour lire. »</p>
+          <div class="passion-signature">Shahd.</div>
+        </div>
       </div>
     </section>
   </main>
@@ -92,7 +77,7 @@
       <span>Shahd Ben Hmida</span>
     </div>
     <div class="footer-actions mono">
-      <a href="index.html">&larr; Retour à l'accueil</a>
+      <a href="../index.html">&larr; Retour à l'accueil</a>
     </div>
   </footer>
 </body>
