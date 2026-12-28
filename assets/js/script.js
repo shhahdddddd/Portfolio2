@@ -757,7 +757,7 @@ document.addEventListener('DOMContentLoaded', () => {
       context: 'Projet Web · React.js',
       desc: 'Boutique en ligne développée avec React.js permettant de parcourir les produits, gérer le panier et offrir une interface responsive et fluide.',
       tags: ['React.js', 'JavaScript', 'E-Commerce', 'CSS3'],
-      url: 'https://github.com/shhahdddddd?tab=repositories'
+      url: 'https://github.com/shhahdddddd/projetnode'
     },
     {
       title: 'Vitesse de Vente ML',
@@ -767,7 +767,7 @@ document.addEventListener('DOMContentLoaded', () => {
       context: 'Projet Machine Learning · Analyse Prédictive',
       desc: "Modèle de Machine Learning conçu pour détecter la vitesse de vente d'un produit afin d'analyser la demande et optimiser la gestion du stock.",
       tags: ['Machine Learning', 'Python', 'Analyse de données', 'Prédiction'],
-      url: 'https://github.com/shhahdddddd?tab=repositories'
+      url: 'https://github.com/shhahdddddd/Pr-dire-la-vitesse-de-vente-d-un-produit'
     },
     {
       title: 'Réservation de Films',
@@ -787,7 +787,7 @@ document.addEventListener('DOMContentLoaded', () => {
       context: 'Projet Personnel · Web Responsive W3C',
       desc: 'Site personnel responsive conforme aux normes du W3C, intégrant un design glassmorphique, un inspecteur de compétences, un formulaire EmailJS et un quiz interactif en JavaScript.',
       tags: ['HTML5', 'CSS3', 'JavaScript ES6', 'Mobile-First'],
-      url: 'https://github.com/shhahdddddd?tab=repositories'
+      url: 'https://github.com/shhahdddddd/-Mon-Portfolio'
     }
   ];
 
@@ -878,7 +878,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (idx !== activeProjectIdx) {
           e.preventDefault();
           updateProjectsDeck(idx);
+          return;
         }
+        const url = projectsData[idx]?.url;
+        if (url) window.open(url, '_blank', 'noopener,noreferrer');
       });
     });
 
@@ -886,11 +889,8 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const idx = parseInt(btn.getAttribute('data-project-id'), 10);
-        if (idx !== activeProjectIdx) {
-          updateProjectsDeck(idx);
-          return;
-        }
-        openProjectModal(idx);
+        const url = projectsData[idx]?.url;
+        if (url) window.open(url, '_blank', 'noopener,noreferrer');
       });
     });
 
