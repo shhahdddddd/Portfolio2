@@ -875,11 +875,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     projectSlides.forEach((slide, idx) => {
       slide.addEventListener('click', (e) => {
-        if (idx !== activeProjectIdx) {
-          e.preventDefault();
-          updateProjectsDeck(idx);
-          return;
-        }
         const url = projectsData[idx]?.url;
         if (url) window.open(url, '_blank', 'noopener,noreferrer');
       });
